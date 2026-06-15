@@ -56,6 +56,8 @@ button:hover{
 button{
     padding:10px;
     margin:20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-radius 0.3s ease;
 }
 nav{
     display:flex;
@@ -84,11 +86,10 @@ nav{
     font-size:x-large;
     color:red;
 }
+ 
 .grid{
     display:grid;
     /*grid-template-columns: 33% 33% 33%;*/
-    
-
 }
 @media(min-width:1024px){
     .grid{
@@ -107,12 +108,8 @@ nav{
     #three{
         grid-row:1/2;
     }
-    #four{
-        grid-row:2/3;
-    }
-    #five{
-        grid-row:2/3;
-    }
+    
+       
 }
 /* #one{
     grid-row:1/2;
@@ -156,4 +153,3 @@ nav{
     grid-template-columns: 50% 50%;
 
  }
-

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>learning Fullstacks</title>
+    
+
+    </head>
+    <body>
+        <p>HELLO WORLD</p>
+        <label>first Number:</label>
+        <input id ="inp" type="number" >
+
+        <label>Second number:</label>
+        <input id="inp2" type="number" >
+
+        
+        <button onclick="Add()">Add</button>
+
+        
+        
+        <p id ="ptag"></p>
+        <script>
+            console.log("hello world")
+            //let x=document.getElementById("inp").value;
+            //let p=document.getElementById("ptag");
+            //p.innerText=x
+            // let x = document.getElementById("inp").value + document.getElementById("inp2").value;
+            // let  p=document.getElementById("ptag");
+            // p.innerText=x
+
+            function Add(){
+                let x=document.getElementById("inp").value;
+                let y=document.getElementById("inp2").value;
+                let p=document.getElementById("ptag");
+                p.innerText=parseFloat(x) + parseFloat(y);
+                //console.log(number(p.value));
+            }
+
+        </script>
+        
+    </body>
+
+</html>
